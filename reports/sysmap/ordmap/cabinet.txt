@@ -1,0 +1,11 @@
+  ord  old                                           new                                           importers
+   10  FCICreate                                     FCICreate                                     catsrv.dll(delay)
+   11  FCIAddFile                                    FCIAddFile                                    catsrv.dll(delay)
+   13  FCIFlushCabinet                               FCIFlushCabinet                               catsrv.dll(delay)
+   14  FCIDestroy                                    FCIDestroy                                    catsrv.dll(delay)
+   20  FDICreate                                     FDICreate                                     cabview.dll(delay),catsrv.dll(delay),dmrc.dll(static),dpx.dll(delay),drvstore.dll(delay),expand.exe(static),spfileq.dll(delay),wuapi.dll(static),wuaueng.dll(static),wucltux.dll(static),wudriver.dll(static),wuwebv.dll(static)
+   21  FDIIsCabinet                                  FDIIsCabinet                                  dpx.dll(delay),drvstore.dll(delay),expand.exe(static),spfileq.dll(delay),wuaueng.dll(static),wuwebv.dll(static)
+   22  FDICopy                                       FDICopy                                       cabview.dll(delay),catsrv.dll(delay),dmrc.dll(static),dpx.dll(delay),drvstore.dll(delay),spfileq.dll(delay),wuapi.dll(static),wuaueng.dll(static),wucltux.dll(static),wudriver.dll(static),wuwebv.dll(static)
+   23  FDIDestroy                                    FDIDestroy                                    cabview.dll(delay),catsrv.dll(delay),dmrc.dll(static),dpx.dll(delay),drvstore.dll(delay),expand.exe(static),spfileq.dll(delay),wuapi.dll(static),wuaueng.dll(static),wucltux.dll(static),wudriver.dll(static),wuwebv.dll(static)
+
+8 ordinals imported, 0 bind to a different function in V:/Windows/System32/cabinet.dll

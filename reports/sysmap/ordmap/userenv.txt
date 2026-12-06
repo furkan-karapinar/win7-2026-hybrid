@@ -1,0 +1,10 @@
+  ord  old                                           new                                           importers
+  135  PingComputer                                  PingComputer                                  profsvc.dll(static)
+  175  CheckXForestLogon                             CheckXForestLogon                             profsvc.dll(static),userinit.exe(static)
+  202  DeleteProfileDirectory                        DeleteProfileDirectory                        profsvc.dll(static),sysdm.cpl(static)
+  203  CheckDirectoryOwnership                       CheckDirectoryOwnership                       profsvc.dll(static)
+  207  CreateDirectoryJunctionsForUserProfile        CreateDirectoryJunctionsForUserProfile        profsvc.dll(static)
+  208  RemapProfile                                  RemapProfile                                  profprov.dll(static)
+  209  CopyProfileDirectoryEx2                       CopyProfileDirectoryEx2                       profsvc.dll(static),shsetup.dll(delay),sysdm.cpl(static)
+
+7 ordinals imported, 0 bind to a different function in V:/Windows/System32/userenv.dll

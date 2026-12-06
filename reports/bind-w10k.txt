@@ -1,0 +1,7 @@
+﻿discache.sys [no 10.0 build]: 3 -> ntoskrnl.exe!ExRegisterAttributeInformationCallback, ntoskrnl.exe!ExUnregisterAttributeInformationCallback, cng.sys!AppHashComputeFileAttributes
+rmcast.sys [10.0 available]: 3 -> NETIO.SYS!NetioSqmTerminate, NETIO.SYS!NetioSqmInitialize, NETIO.SYS!NetioSqmWriteEvent
+tcpip.sys [10.0 available]: 12 -> NETIO.SYS!NetioSqmWriteEvent, NETIO.SYS!WfpStartMacShim, NETIO.SYS!NetioSqmInitialize, NETIO.SYS!NetioSqmTerminate, NETIO.SYS!KfdDeregisterLayerChangeCallback, NETIO.SYS!KfdRegisterLayerChangeCallback ...
+tcpipreg.sys [10.0 available]: 3 -> NETIO.SYS!NetioSqmWriteEvent, NETIO.SYS!NetioSqmInitialize, NETIO.SYS!NetioSqmTerminate
+tunnel.sys [10.0 available]: 3 -> NETIO.SYS!NetioSqmTerminate, NETIO.SYS!NetioSqmInitialize, NETIO.SYS!NetioSqmWriteEvent
+wfplwf.sys [no 10.0 build]: 3 -> NETIO.SYS!KfdRegisterLayerChangeCallback, NETIO.SYS!WfpMacOutboundShim, NETIO.SYS!WfpMacInboundShim
+== 6 of 306 PEs have unresolved imports

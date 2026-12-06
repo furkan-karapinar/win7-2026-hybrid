@@ -1,0 +1,4 @@
+  ord  old                                           new                                           importers
+ 1000  SaferiRegisterExtensionDll                    SaferiRegisterExtensionDll                    appidapi.dll(static)
+
+1 ordinals imported, 0 bind to a different function in V:/Windows/System32/advapi32.dll

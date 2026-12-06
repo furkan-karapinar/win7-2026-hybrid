@@ -1,0 +1,9 @@
+  ord  old                                           new                                           importers
+  105  CheckAccessForPolicyGeneration                -                                             gpedit.dll(static)  <-- DIFFERENT
+  107  GetGroupPolicyNetworkName                     GetGroupPolicyNetworkName                     hnetcfg.dll(static)
+  111  TranslateNameXForest                          AreThereVisibleShutdownScriptsInternalWorker  gpedit.dll(static),gpsvc.dll(static)  <-- DIFFERENT
+  113  EnterCriticalPolicySectionEx                  EnterCriticalPolicySectionEx                  wfapigp.dll(delay)
+  114  EnterCriticalPolicySectionForUserEx           EnterCriticalPolicySectionForUserEx           gpsvc.dll(static)
+  115  RefreshPolicyForPrincipal                     RefreshPolicyForPrincipal                     gpedit.dll(static),gpupdate.exe(static)
+
+6 ordinals imported, 2 bind to a different function in V:/Windows/System32/gpapi.dll

@@ -1,0 +1,34 @@
+== ext-ms-win-ntos-processparameters-l1-1-0.dll (1) ==
+  PsDestroyProcessParameterOverrides
+== ext-ms-win-ntos-tm-l1-1-0.dll (1) ==
+  NtReadOnlyEnlistment
+== PSHED.dll (1) ==
+  PshedDoPfa
+== BOOTVID.dll (1) ==
+  VidInitialize
+== ext-ms-win-ntos-clipsp-l1-1-0.dll (1) ==
+  ClipSpInitialize
+== kdcom.dll (1) ==
+  KdSetHiberRange
+== ext-ms-win-ntos-kcminitcfg-l1-1-0.dll (1) ==
+  CmCompleteInitMachineConfig
+== ext-ms-win-ntos-ksr-l1-1-3.dll (1) ==
+  KsrQueryMetadata
+== ext-ms-win-ntos-trace-l1-1-0.dll (1) ==
+  TraceInitSystem
+== ext-ms-win-ntos-ksecurity-l1-1-1.dll (1) ==
+  QueryUpdateFileEaAllowedExt
+== ext-ms-win-ntos-werkernel-l1-1-1.dll (1) ==
+  WerLiveKernelCancelReport
+== ext-ms-win-ntos-ucode-l1-1-0.dll (1) ==
+  ExpMicrocodeInformationLoad
+== ext-ms-win-ntos-stateseparation-l1-1-0.dll (1) ==
+  ExpInitializeStateSeparationPhase1
+== ext-ms-win-fs-clfs-l1-1-0.dll (1) ==
+  ClfsLsnEqual
+== CI.dll (1) ==
+  CiInitialize
+== msrpc.sys (1) ==
+  MesHandleFree
+== cng.sys (1) ==
+  BCryptExportKey

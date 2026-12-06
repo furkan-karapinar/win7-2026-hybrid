@@ -1,0 +1,20 @@
+  ord  old                                           new                                           importers
+  100  DwmpDxGetWindowSharedSurface                  DwmpDxGetWindowSharedSurface                  d3d9.dll(static),ddraw.dll(static)
+  101  DwmpDxUpdateWindowSharedSurface               DwmpDxUpdateWindowSharedSurface               d3d9.dll(static),ddraw.dll(static)
+  102  DwmEnableComposition                          DwmEnableComposition                          RDVGHelper.exe(static)
+  103  DwmpRestartComposition                        DwmpRestartComposition                        themeui.dll(delay)
+  106  DwmpIsCompositionCapable                      DwmpIsCompositionCapable                      themecpl.dll(static),themeui.dll(delay)
+  107  DwmpGetGlobalState                            DwmpGetGlobalState                            themecpl.dll(static)
+  113  DwmpActivateLivePreview                       DwmpActivateLivePreview                       AltTab.dll(static)
+  115  DwmpStartupViaUserInit                        DllGetClassObject                             userinit.exe(delay)  <-- DIFFERENT
+  120  DwmpSetAssessmentUsage                        DwmEnableMMCSS                                themeui.dll(delay)  <-- DIFFERENT
+  124  DwmpRegisterThumbnail                         DwmpRegisterThumbnail                         AltTab.dll(static)
+  125  DwmpDxBindSwapChain                           DwmGetCompositionTimingInfo                   d3d9.dll(static)  <-- DIFFERENT
+  126  DwmpDxUnbindSwapChain                         DwmGetGraphicsStreamClient                    d3d9.dll(static)  <-- DIFFERENT
+  127  DwmpGetColorizationParameters                 DwmpGetColorizationParameters                 themecpl.dll(static),themeui.dll(delay)
+  128  DwmpDxgiIsThreadDesktopComposited             DwmpDxgiIsThreadDesktopComposited             d3d9.dll(static),ddraw.dll(static)
+  129  DwmpDxgiDisableRedirection                    DwmGetGraphicsStreamTransformHint             d3d9.dll(static),ddraw.dll(static)  <-- DIFFERENT
+  130  DwmpDxgiEnableRedirection                     DwmGetTransportAttributes                     d3d9.dll(static),ddraw.dll(static)  <-- DIFFERENT
+  131  DwmpSetColorizationParameters                 DwmpSetColorizationParameters                 themecpl.dll(static),themeui.dll(delay)
+
+17 ordinals imported, 6 bind to a different function in V:/Windows/System32/dwmapi.dll

@@ -1,0 +1,63 @@
+# N18 Faz C.19: WOW64 twin of patchlist.txt - Win7 SysWOW64 modules (paths relative to SysWOW64) whose imports the
+# 19041 x86 core cannot satisfy (tools\impgap.py over _scratch\wow7mix -> kdlogs\impgap_wow.txt). Forwarders: compat\w7fwd\out32.
+#   ntdll.dll=ntdl7.dll        : Win7 ntdll NONAME ordinals 1..7 (x86 stdcall stubs)
+#   KERNEL32.dll=krnl32w7.dll  : Win7 kernel32 names 19041 dropped
+#   dwmapi.dll=dwmap7.dll      : Win7 private dwmapi ordinals (19041 dwmapi gave them to other functions)
+# Win7 comctl32 v6 (x86 WinSxS, manifest-bound) imports KERNEL32!WerpNotifyUseStringResource:
+..\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll KERNEL32.dll=krnl32w7.dll
+apphelp.dll ntdll.dll=ntdl7.dll
+bitsadmin.exe ntdll.dll=ntdl7.dll
+cfgbkend.dll ntdll.dll=ntdl7.dll
+crypt32.dll KERNEL32.dll=krnl32w7.dll
+dmband.dll ntdll.dll=ntdl7.dll
+dmcompos.dll ntdll.dll=ntdl7.dll
+dmime.dll ntdll.dll=ntdl7.dll
+dmscript.dll ntdll.dll=ntdl7.dll
+dmstyle.dll ntdll.dll=ntdl7.dll
+dplaysvr.exe ntdll.dll=ntdl7.dll
+dplayx.dll ntdll.dll=ntdl7.dll
+dpmodemx.dll ntdll.dll=ntdl7.dll
+dpnathlp.dll ntdll.dll=ntdl7.dll
+dpnet.dll ntdll.dll=ntdl7.dll
+dpnhpast.dll ntdll.dll=ntdl7.dll
+dpnhupnp.dll ntdll.dll=ntdl7.dll
+dpnsvr.exe ntdll.dll=ntdl7.dll
+dpwsockx.dll ntdll.dll=ntdl7.dll
+efsutil.dll ntdll.dll=ntdl7.dll
+gcdef.dll ntdll.dll=ntdl7.dll
+imapi.dll ntdll.dll=ntdl7.dll
+intl.cpl KERNEL32.dll=krnl32w7.dll
+IPHLPAPI.DLL ntdll.dll=ntdl7.dll
+iprtrmgr.dll ntdll.dll=ntdl7.dll
+Magnification.dll ntdll.dll=ntdl7.dll dwmapi.dll=dwmap7.dll
+mapi32.dll ntdll.dll=ntdl7.dll
+mapistub.dll ntdll.dll=ntdl7.dll
+msaatext.dll ntdll.dll=ntdl7.dll
+msxml6.dll ntdll.dll=ntdl7.dll
+odbc32.dll ntdll.dll=ntdl7.dll
+odbccp32.dll ntdll.dll=ntdl7.dll
+odbctrac.dll ntdll.dll=ntdl7.dll
+P2P.dll ntdll.dll=ntdl7.dll
+pid.dll ntdll.dll=ntdl7.dll
+qedit.dll ntdll.dll=ntdl7.dll
+Query.dll ntdll.dll=ntdl7.dll
+rasapi32.dll ntdll.dll=ntdl7.dll
+rasmontr.dll ntdll.dll=ntdl7.dll
+rasphone.exe ntdll.dll=ntdl7.dll
+rtm.dll ntdll.dll=ntdl7.dll
+schannel.dll ntdll.dll=ntdl7.dll
+shell32.dll ntdll.dll=ntdl7.dll KERNEL32.dll=krnl32w7.dll
+shimeng.dll ntdll.dll=ntdl7.dll
+shlwapi.dll ntdll.dll=ntdl7.dll
+sppc.dll ntdll.dll=ntdl7.dll
+sqlsrv32.dll ntdll.dll=ntdl7.dll
+timedate.cpl KERNEL32.dll=krnl32w7.dll
+tzutil.exe KERNEL32.dll=krnl32w7.dll
+utildll.dll ntdll.dll=ntdl7.dll
+winmm.dll ntdll.dll=ntdl7.dll
+xmlprovi.dll ntdll.dll=ntdl7.dll
+themecpl.dll dwmapi.dll=dwmap7.dll
+explorer.exe dwmapi.dll=dwmap7.dll
+AltTab.dll dwmapi.dll=dwmap7.dll
+# 19041 x86 d3d9 (staged in SysWOW64 below): shellfolders api-set -> Win7 shell32 (x86 shfold7, as patchlist.txt)
+d3d9.dll api-ms-win-shell-shellfolders-l1-1-0.dll=w7shellfolders-compat-forwarder-l1-1.dll

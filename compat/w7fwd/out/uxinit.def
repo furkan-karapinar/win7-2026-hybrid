@@ -1,0 +1,4 @@
+LIBRARY uxinit.dll
+EXPORTS
+ ThemesOnEarlyCreateSession
+ ThemesOnCreateSession

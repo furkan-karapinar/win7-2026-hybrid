@@ -1,0 +1,22 @@
+﻿powershell : 'vswhere.exe' is not recognized as an internal or external command,
+At line:1 char:320
++ ... pat\wlumfd; powershell -NoProfile -File .\build.ps1 *> out\build.log; ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('vswhere.exe' i...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+wlumfd.c
+   wlumfd.lib kitaplığı ve wlumfd.exp nesnesi oluşturuluyor
+patched C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\wlumfd\..\..\_scratch\w7bin\winlogon.exe -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\wlumfd\out\winlogon.exe
+
+
+    Directory: C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\wlumfd\out
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        29.11.2026     18:14           9216 wlumfd.dll                                                           
+-a----        29.11.2026     18:14         390656 winlogon.exe                                                         
+
+

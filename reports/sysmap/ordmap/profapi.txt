@@ -1,0 +1,9 @@
+  ord  old                                           new                                           importers
+  101  CreateEnvBlock                                CreateEnvBlock                                ubpm.dll(static)
+  102  DestroyEnvBlock                               DestroyEnvBlock                               ubpm.dll(static)
+  103  ExpandEnvStringForUser                        ExpandEnvStringForUser                        BdeHdCfgLib.dll(static),bdesvc.dll(static),fveui.dll(static),fvewiz.dll(static),manage-bde.exe(static),vaultsvc.dll(static)
+  104  GetBasicProfileFolderPath                     GetBasicProfileFolderPath                     aitagent.exe(static),cryptnet.dll(delay),cryptsvc.dll(delay),PeerDistSh.dll(static),PeerDistSvc.dll(static),profprov.dll(static),profsvc.dll(static),rasdlg.dll(delay),rasgcw.dll(delay),rasplap.dll(delay),sysdm.cpl(static)
+  105  LoadProfileBasic                              LoadProfileBasic                              ubpm.dll(static)
+  106  UnloadProfileBasic                            UnloadProfileBasic                            ubpm.dll(static)
+
+6 ordinals imported, 0 bind to a different function in V:/Windows/System32/profapi.dll

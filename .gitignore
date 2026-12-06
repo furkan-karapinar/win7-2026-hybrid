@@ -1,0 +1,27 @@
+# Win7 2026 Edition (19041 kernel + Win7 user mode hybrid): only sources, tools and reports are tracked.
+# VM disks, ISOs, WIM mounts, symbols, kd logs and every other workspace folder stay local.
+/*
+!/.gitignore
+!/README.md
+!/compat/
+!/tools/
+!/reports/
+!/shim/
+!/plan-win11-kernel-win7.md
+!/progress-faz0.md
+
+# Build outputs and binaries (some are derived from Microsoft files - not redistributed)
+*.exe
+*.dll
+*.sys
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+*.pyc
+__pycache__/
+*.thumbprint
+
+# Unrelated to this project
+/reports/anydesk-*

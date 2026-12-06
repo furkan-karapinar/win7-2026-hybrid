@@ -1,0 +1,20 @@
+  ord  old                                           new                                           importers
+    1  QueryThemeServices                            QueryThemeServices                            themecpl.dll(static),themeui.dll(delay)
+    4  ApplyTheme                                    rva 0x8db58                                   sethc.exe(static)  <-- DIFFERENT
+    7  GetThemeDefaults                              GetThemeDefaults                              themeui.dll(delay)
+    8  EnumThemes                                    EnumThemes                                    themeui.dll(delay)
+    9  EnumThemeColors                               EnumThemeColors                               themeui.dll(delay)
+   10  EnumThemeSizes                                EnumThemeSizes                                themeui.dll(delay)
+   13  DrawNCPreview                                 rva 0x8db82                                   themeui.dll(delay)  <-- DIFFERENT
+   14  RegisterDefaultTheme                          RegisterDefaultTheme                          themeui.dll(delay)
+   43  ClassicGetSystemMetrics                       ClassicGetSystemMetrics                       Display.dll(static),themeui.dll(delay)
+   45  ClassicSystemParametersInfoW                  ClassicSystemParametersInfoW                  themeui.dll(delay)
+   47  DrawThemeBackgroundEx                         DrawThemeBackgroundEx                         dui70.dll(delay),ieframe.dll(delay),UIRibbon.dll(delay),wucltux.dll(static)
+   48  GetThemeParseErrorInfo                        GetThemeParseErrorInfo                        themeui.dll(delay)
+   61  OpenThemeDataEx                               OpenThemeDataEx                               mshtml.dll(delay)
+   65  SetSystemVisualStyle                          SetSystemVisualStyle                          sethc.exe(static),themeui.dll(delay)
+   69  EnumThemeProperties                           EnumThemeProperties                           themeui.dll(delay)
+   73  IsThemeActiveByPolicy                         IsThemeActiveByPolicy                         themeui.dll(delay)
+   76  EnableServiceConnection                       EnableServiceConnection                       authui.dll(delay)
+
+17 ordinals imported, 2 bind to a different function in V:/Windows/System32/uxtheme.dll

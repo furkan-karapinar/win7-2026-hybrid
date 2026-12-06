@@ -1,0 +1,132 @@
+# Win7 System32 modules whose imports 19041 cannot satisfy (tools\impgap.py over the staged image, 2026-11-28).
+# <module> OLD=NEW ... : tools\patch_import.py renames the import so it binds to a compat\w7fwd forwarder.
+#   ntdll.dll=ntdl7.dll       : Win7 ntdll NONAME ordinals 1..7 (Ait/Sbt telemetry)
+#   KERNEL32.dll=krnl32w7.dll : Win7 kernel32 names that live in 19041 kernelbase (WerpNotifyUseStringResource)
+apphelp.dll ntdll.dll=ntdl7.dll
+cfgbkend.dll ntdll.dll=ntdl7.dll
+dpnathlp.dll ntdll.dll=ntdl7.dll
+dpnet.dll ntdll.dll=ntdl7.dll
+dpnhpast.dll ntdll.dll=ntdl7.dll
+dpnhupnp.dll ntdll.dll=ntdl7.dll
+dpnsvr.exe ntdll.dll=ntdl7.dll
+gcdef.dll ntdll.dll=ntdl7.dll
+imapi.dll ntdll.dll=ntdl7.dll
+iprtrmgr.dll ntdll.dll=ntdl7.dll
+Magnification.dll ntdll.dll=ntdl7.dll
+odbc32.dll ntdll.dll=ntdl7.dll
+odbccp32.dll ntdll.dll=ntdl7.dll
+odbctrac.dll ntdll.dll=ntdl7.dll
+P2P.dll ntdll.dll=ntdl7.dll
+pid.dll ntdll.dll=ntdl7.dll
+Query.dll ntdll.dll=ntdl7.dll
+rasapi32.dll ntdll.dll=ntdl7.dll
+rasmontr.dll ntdll.dll=ntdl7.dll
+rasphone.exe ntdll.dll=ntdl7.dll
+rdpcfgex.dll ntdll.dll=ntdl7.dll
+rtm.dll ntdll.dll=ntdl7.dll
+#   shell32 wstr:kernel32.dll=krnl32w7.dll : AuxUlibInitialize/PcaCheckEnablePca/DELAY_LOAD_KERNEL32 GetProcAddress on
+#   GetModuleHandleW(L"kernel32.dll"); PrivIsDllSynchronizationHeld is gone in 19041 (UAC runas -> 127, dwm7bm)
+shell32.dll ntdll.dll=ntdl7.dll KERNEL32.dll=krnl32w7.dll USER32.dll=user7w.dll UxTheme.dll=uxthem7.dll wstr:kernel32.dll=krnl32w7.dll
+shimeng.dll ntdll.dll=ntdl7.dll
+shlwapi.dll ntdll.dll=ntdl7.dll
+sppc.dll ntdll.dll=ntdl7.dll
+sqlsrv32.dll ntdll.dll=ntdl7.dll
+utildll.dll ntdll.dll=ntdl7.dll
+winmm.dll ntdll.dll=ntdl7.dll
+xmlprovi.dll ntdll.dll=ntdl7.dll
+# WinSxS (path relative to System32): Win7 comctl32 v6, loaded by LogonUI/authui through the manifest (bn101);
+#   wstr:LPK=GDI32 : Edit_Create takes the LpkEditControl table from GetModuleHandleW(L"LPK"), 19041 keeps it in gdi32 (bn102)
+..\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_fa396087175ac9ac\comctl32.dll KERNEL32.dll=krnl32w7.dll wstr:LPK=GDI32 UxTheme.dll=uxthem7.dll
+# N16n (2026-11-29, tools\sysmap.py + ordscan.py/ordmap.py): Win7 modules that could not load or bound ordinals to a
+#   different 19041 function. Side-by-side Win7 originals (same-length names, staged from the Win7 base):
+#   wr7=wer, firewallap7=FirewallAPI, vaultcl7=vaultcli, iertutw7=iertutil (every Win7 importer: one IE stack), gpap7=gpapi
+#   (gpsvc/gpedit #111 meant TranslateNameXForest, 19041: AreThereVisibleShutdownScriptsInternalWorker).
+#   Forwarders + stubs (compat\w7fwd\fwd.py): cfgmgr7w (CMP_*Notification), dnsap7 (DnsLog*), setupap7 (pSetup*Driver*),
+#   regap7 (Reg*AllowDWM), uxthem7 (#4/#13), dwmap7 (Win7 private ordinals 115/120/125/126/129/130), krnl32w7 extras.
+audiosrv.dll CFGMGR32.dll=cfgmgr7w.dll
+authfwcfg.dll FirewallAPI.dll=firewallap7.dll
+bdesvc.dll CFGMGR32.dll=cfgmgr7w.dll
+bitsadmin.exe ntdll.dll=ntdl7.dll
+cmifw.dll FirewallAPI.dll=firewallap7.dll
+corpol.dll iertutil.dll=iertutw7.dll
+# N16v: dnsrslvr is 19041 now (Core10) - Win7 dnsrslvr called dnsapi!NetInfo_Build(flags) but 19041 takes (flags, DWORD *status) -> NULL write, svchost -k NetworkService died every boot
+drvinst.exe SETUPAPI.dll=setupap7.dll
+DWWIN.EXE wer.dll=wr7.dll
+dxtrans.dll iertutil.dll=iertutw7.dll
+FirewallControlPanel.dll FirewallAPI.dll=firewallap7.dll
+fwcfg.dll FirewallAPI.dll=firewallap7.dll
+gpedit.dll GPAPI.dll=gpap7.dll
+gpsvc.dll GPAPI.dll=gpap7.dll
+gpupdate.exe GPAPI.dll=gpap7.dll
+hnetcfg.dll GPAPI.dll=gpap7.dll
+ie4uinit.exe iertutil.dll=iertutw7.dll
+iedkcs32.dll iertutil.dll=iertutw7.dll
+ieframe.dll iertutil.dll=iertutw7.dll
+iepeers.dll iertutil.dll=iertutw7.dll
+imgutil.dll iertutil.dll=iertutw7.dll
+inetcpl.cpl iertutil.dll=iertutw7.dll
+intl.cpl KERNEL32.dll=krnl32w7.dll
+jsproxy.dll iertutil.dll=iertutw7.dll
+kmddsp.tsp ntdll.dll=ntdl7.dll
+mapi32.dll ntdll.dll=ntdl7.dll
+mapistub.dll ntdll.dll=ntdl7.dll
+MPSSVC.dll FirewallAPI.dll=firewallap7.dll
+msaatext.dll ntdll.dll=ntdl7.dll
+msfeeds.dll iertutil.dll=iertutw7.dll
+msfeedsbs.dll iertutil.dll=iertutw7.dll
+mshtml.dll iertutil.dll=iertutw7.dll
+mshtmled.dll iertutil.dll=iertutw7.dll
+msrating.dll iertutil.dll=iertutw7.dll
+mstime.dll iertutil.dll=iertutw7.dll
+msxml6.dll ntdll.dll=ntdl7.dll
+ndptsp.tsp ntdll.dll=ntdl7.dll
+nshipsec.dll FirewallAPI.dll=firewallap7.dll
+occache.dll iertutil.dll=iertutw7.dll
+qedit.dll ntdll.dll=ntdl7.dll
+regsvc.dll KERNEL32.dll=krnl32w7.dll
+sethc.exe UxTheme.dll=uxthem7.dll
+# N16w: Win7 explorer opens theme classes "TrayNotify" / "ShowDesktop" that 19041 aero.msstyles lacks -> classic fill
+explorer.exe UxTheme.dll=uxthem7.dll
+# N18 F.2: Win7 DirectUI parses Win7 shellstyle stylesheets (gtc(ReadingPane,1,0,gradientcolor1) ...) that 19041
+#   aero.msstyles cannot answer -> DUI_ReloadTheme 0x80070490, Explorer folder view never created; uxthem7 serves
+#   dui70 theme classes from the Win7 uxtheme copy on aero7
+dui70.dll UxTheme.dll=uxthem7.dll
+# N18 E.8: Win7 ExplorerFrame re-applies identical glass margins in a loop (DwmExtendFrameIntoClientArea ~25/s -> hung
+#   CabinetWClass, Control Panel never opens); dwmap7 drops repeats (same hwnd+margins within 2 s). Delay import.
+ExplorerFrame.dll dwmapi.dll=dwmap7.dll
+# N16x (tools\sigdiff.py): 19041 imm32!CtfImmLastEnabledWndDestroy takes (BOOL, DWORD); Win7 msctf passes one arg
+msctf.dll IMM32.dll=imm7w.dll
+srvsvc.dll CFGMGR32.dll=cfgmgr7w.dll
+themeui.dll UxTheme.dll=uxthem7.dll dwmapi.dll=dwmap7.dll
+timedate.cpl KERNEL32.dll=krnl32w7.dll
+tscfgwmi.dll REGAPI.dll=regap7.dll
+tzutil.exe KERNEL32.dll=krnl32w7.dll
+url.dll iertutil.dll=iertutw7.dll
+urlmon.dll iertutil.dll=iertutw7.dll
+# N17h: userinit.exe is 19041 now (MinTCB list, level 0x0C: a patched Win7 exe has no catalog hash) - userinit.exe dwmapi.dll=dwmap7.dll
+Vault.dll VAULTCLI.dll=vaultcl7.dll
+# N16x (sigdiff): Win8+ VaultGetItem/VaultRemoveItem gained a pPackageSid argument (7->8 / 5->6 args); every Win7 importer -> Win7 vaultcli
+BioCredProv.dll VAULTCLI.dll=vaultcl7.dll
+CertEnroll.dll VAULTCLI.dll=vaultcl7.dll
+certreq.exe VAULTCLI.dll=vaultcl7.dll
+certutil.exe VAULTCLI.dll=vaultcl7.dll
+wbiosrvc.dll VAULTCLI.dll=vaultcl7.dll
+VaultCmd.exe VAULTCLI.dll=vaultcl7.dll
+webcheck.dll iertutil.dll=iertutw7.dll
+werconcpl.dll wer.dll=wr7.dll
+wercplsupport.dll wer.dll=wr7.dll
+WerFault.exe wer.dll=wr7.dll
+wermgr.exe wer.dll=wr7.dll
+werui.dll wer.dll=wr7.dll
+wfapigp.dll FirewallAPI.dll=firewallap7.dll GPAPI.dll=gpap7.dll
+wininet.dll iertutil.dll=iertutw7.dll
+# 19041 d3d9 (staged in Core10; Win7 d3d9 needs user32 SfmDxGetSwapChainStats + dwmapi #125/126): shellfolders api-set -> Win7 shell32
+d3d9.dll api-ms-win-shell-shellfolders-l1-1-0.dll=w7shellfolders-compat-forwarder-l1-1.dll
+# N16p: Win7 winlogon delay-imports uxinit #7 only; 19041 needs #13 ThemesOnEarlyCreateSession first (dwm 80070490)
+# N16z: winlogon is now the signed 19041 one (CI) - must not be patched
+# winlogon.exe uxinit.dll=uxini7.dll
+# N17j: shell32 (delay) + Win7 comctl32 v6 also -> uxthem7, so their theme handles come from the private Win7 aero.msstyles
+# N19a: Win7 consent -> side-by-side Win7 credui (19041 worker returns 0x1f); its only 19041 gap is
+#   Secur32!CredParseUserNameWithType, exported by 19041 sechost
+consent.exe credui.dll=credu7.dll
+credu7.dll Secur32.dll=sechost.dll

@@ -1,0 +1,96 @@
+module	dll	symbol	kind	w10	host
+dwm.exe	USER32.dll	CheckDesktopByThreadId	static	missing	USER32.dll
+dwm.exe	USER32.dll	DwmStopRedirection	static	missing	USER32.dll
+dwm.exe	USER32.dll	DwmStartRedirection	static	missing	USER32.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerWaitForMultipleObjects	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerLockMemoryAllocations	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerEnableMMCSS	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerPlayingVideo	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmInitializeTransport	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmShutdownTransport	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerShouldRemainOnHibernate	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerDispatchMessage	static	missing	dwmredir.dll
+dwm.exe	dwmredir.dll	DwmRedirectionManagerFailMessage	static	missing	dwmredir.dll
+dwm.exe	dwmcore.dll	MilChannel_CommitChannel	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilComposition_WaitForNextMessage	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilResource_SendCommand	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilConnection_DestroyChannel	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilConnection_ClearSfmEventOnPartition	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilConnection_HandleSfmEventOnPartition	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilChannel_GetMarshalType	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilComposition_PeekNextMessage	static	missing	dwmcore.dll
+dwm.exe	dwmcore.dll	MilCompositionEngine_UpdateSchedulerSettings	static	missing	dwmcore.dll
+dwm.exe	OLEAUT32.dll	#2 (w7:- w10:SysAllocString)	delay	ordinal	OLEAUT32.dll
+dwm.exe	OLEAUT32.dll	#6 (w7:- w10:SysFreeString)	delay	ordinal	OLEAUT32.dll
+dwm.exe	COMCTL32.dll	#345 (w7:- w10:-)	delay	missing	COMCTL32.dll
+dwm.exe	SHLWAPI.dll	#559 (w7:- w10:-)	delay	ordinal	SHLWAPI.dll
+dwm.exe	dwmapi.dll	#124 (w7:- w10:-)	delay	ordinal	dwmapi.dll
+dwm.exe	dwmapi.dll	#118 (w7:- w10:DwmDetachMilContent)	delay	ordinal	dwmapi.dll
+dwm.exe	dwmapi.dll	#119 (w7:- w10:DwmEnableBlurBehindWindow)	delay	ordinal	dwmapi.dll
+uDWM.dll	USER32.dll	UpdateWindowTransform	static	missing	USER32.dll
+uDWM.dll	dwmcore.dll	MilChannel_EndCommand	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilChannel_AppendCommandData	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilChannel_BeginCommand	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilResource_CreateOrAddRefOnChannel	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilResource_SendCommand	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilChannel_CommitChannel	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilChannel_GetMarshalType	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilConnection_DestroyChannel	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilResource_ReleaseOnChannel	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilResource_SendCommandBitmapSource	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilChannel_FreeSyncCommandReplay	static	missing	dwmcore.dll
+uDWM.dll	dwmcore.dll	MilChannel_SendSyncCommand	static	missing	dwmcore.dll
+uDWM.dll	dwmredir.dll	DwmRedirectionManagerSetClientChannel	static	missing	dwmredir.dll
+uDWM.dll	dwmredir.dll	DwmRedirectionManagerSetClientRenderTarget	static	missing	dwmredir.dll
+uDWM.dll	OLEAUT32.dll	#8 (w7:- w10:VariantInit)	delay	ordinal	OLEAUT32.dll
+uDWM.dll	OLEAUT32.dll	#2 (w7:- w10:SysAllocString)	delay	ordinal	OLEAUT32.dll
+uDWM.dll	COMCTL32.dll	#381 (w7:- w10:-)	delay	missing	COMCTL32.dll
+dwmcore.dll	USER32.dll	#1553 (w7:- w10:DwmGetDxRgn)	static	ordinal	USER32.dll
+dwmcore.dll	USER32.dll	SfmDxSetSwapChainStats	static	missing	USER32.dll
+dwmcore.dll	USER32.dll	SfmDxReportPendingBindingsToDwm	static	missing	USER32.dll
+dwmcore.dll	USER32.dll	SfmDxQuerySwapChainBindingStatus	static	missing	USER32.dll
+dwmcore.dll	USER32.dll	SfmDxSetSwapChainBindingStatus	static	missing	USER32.dll
+dwmcore.dll	USER32.dll	SfmDxReleaseSwapChain	static	missing	USER32.dll
+dwmcore.dll	USER32.dll	SfmDxOpenSwapChain	static	missing	USER32.dll
+dwmcore.dll	GDI32.dll	#1007 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1000 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1003 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1011 (w7:- w10:AbortDoc)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1006 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1004 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1009 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1010 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1005 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmcore.dll	GDI32.dll	#1002 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmredir.dll	USER32.dll	#1553 (w7:- w10:DwmGetDxRgn)	static	ordinal	USER32.dll
+dwmredir.dll	GDI32.dll	#1007 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmredir.dll	GDI32.dll	#1001 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmredir.dll	dwmcore.dll	MilCompositionEngine_DeinitializePartitionManager	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_BeginCommand	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_AppendCommandData	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_EndCommand	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilResource_DuplicateHandle	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilConnection_DestroyChannel	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilComposition_PeekNextMessage	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilComposition_WaitForNextMessage	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilCompositionEngine_GetFeedbackReader	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_SetReceiveBroadcastMessages	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilTransport_DisconnectTransport	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilTransport_ShutDownConnectionManager	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilTransport_Create	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilTransport_InitializeConnectionManager	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilTransport_CreateSurfaceManager	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilCompositionEngine_InitializePartitionManager	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilCoreClientIsDwm	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilVersionCheck	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilResource_ReleaseOnChannel	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_SendSyncCommand	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilComposition_SyncFlush	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilResource_SendCommand	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_GetMarshalType	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilChannel_CommitChannel	static	missing	dwmcore.dll
+dwmredir.dll	dwmcore.dll	MilResource_CreateOrAddRefOnChannel	static	missing	dwmcore.dll
+dwmapi.dll	GDI32.dll	#1005 (w7:- w10:-)	static	ordinal	GDI32.dll
+dwmapi.dll	USER32.dll	#1554 (w7:- w10:-)	static	ordinal	USER32.dll
+dwmapi.dll	USER32.dll	SfmDxBindSwapChain	static	missing	USER32.dll
+dwmapi.dll	USER32.dll	SfmDxReleaseSwapChain	static	missing	USER32.dll

@@ -1,0 +1,72 @@
+﻿ntdl7: 2430 names
+krnl32w7: 1633 names
+cfgmgr32: 278 exports -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out\cfgmgr7w_exports.h
+dnsapi: 289 exports -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out\dnsap7_exports.h
+setupapi: 679 exports -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out\setupap7_exports.h
+regapi: 100 exports -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out\regap7_exports.h
+uxtheme: 191 exports -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out\uxthem7_exports.h
+dwmapi: 99 exports -> C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out\dwmap7_exports.h
+powershell : 'vswhere.exe' is not recognized as an internal or external command,
+At line:1 char:302
++ ... tch {} } }; powershell -NoProfile -File .\build.ps1 *> out\build.log; ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('vswhere.exe' i...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+ntdl7.c
+   ntdl7.lib kitaplığı ve ntdl7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+krnl32w7.c
+   krnl32w7.lib kitaplığı ve krnl32w7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+cfgmgr7w.c
+   cfgmgr7w.lib kitaplığı ve cfgmgr7w.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+dnsap7.c
+   dnsap7.lib kitaplığı ve dnsap7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+setupap7.c
+   setupap7.lib kitaplığı ve setupap7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+regap7.c
+   regap7.lib kitaplığı ve regap7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+uxthem7.c
+uxthem7.obj : warning LNK4104: 'DllCanUnloadNow' sembolünün dışarı aktarılması ÖZEL olmalıdır
+uxthem7.obj : warning LNK4104: 'DllGetClassObject' sembolünün dışarı aktarılması ÖZEL olmalıdır
+   uxthem7.lib kitaplığı ve uxthem7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+dwmap7.c
+dwmap7.obj : warning LNK4104: 'DllCanUnloadNow' sembolünün dışarı aktarılması ÖZEL olmalıdır
+dwmap7.obj : warning LNK4104: 'DllGetClassObject' sembolünün dışarı aktarılması ÖZEL olmalıdır
+   dwmap7.lib kitaplığı ve dwmap7.exp nesnesi oluşturuluyor
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+shfold7.c
+   w7shellfolders-compat-forwarder-l1-1.lib kitaplığı ve w7shellfolders-compat-forwarder-l1-1.exp nesnesi oluşturuluyor
+
+
+    Directory: C:\Users\Furkan\Documents\deepseek-harness\default-workspace\compat\w7fwd\out
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        29.11.2026     17:52          22016 cfgmgr7w.dll                                                         
+-a----        29.11.2026     17:52          19968 dnsap7.dll                                                           
+-a----        29.11.2026     17:52           5632 dwmap7.dll                                                           
+-a----        29.11.2026     17:52          99840 krnl32w7.dll                                                         
+-a----        29.11.2026     17:52         146944 ntdl7.dll                                                            
+-a----        29.11.2026     17:52           8192 regap7.dll                                                           
+-a----        29.11.2026     17:52          49664 setupap7.dll                                                         
+-a----        29.11.2026     17:52           8704 uxthem7.dll                                                          
+-a----        29.11.2026     17:52           1024 w7shellfolders-compat-forwarder-l1-1.dll                             
+
+

@@ -1,0 +1,9 @@
+  ord  old                                           new                                           importers
+ 1554  DwmHintDxUpdate                               dummyImmWINNLSEnableIME                       rdpd3d.dll(static)  <-- DIFFERENT
+ 1555  SfmGetLogicalSurfaceBinding                   CharLowerA                                    rdpd3d.dll(static)  <-- DIFFERENT
+ 2001  SetMagnificationInputTransform                SetMagnificationInputTransform                Magnify.exe(static)
+ 2002  GetMagnificationInputTransform                GetMagnificationInputTransform                wisptis.exe(static)
+ 2500  SendGestureInput                              _UserTestTokenForInteractive                  wisptis.exe(static)  <-- DIFFERENT
+ 2502  RegisterDefaultGestureHandler                 gapfnScSendMessage                            UIHub.dll(static)  <-- DIFFERENT
+
+6 ordinals imported, 4 bind to a different function in V:/Windows/System32/user32.dll

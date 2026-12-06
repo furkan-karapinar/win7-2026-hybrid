@@ -1,0 +1,84 @@
+routine	w7_type	w7_size	w10_type	w10_size	status
+DwmAsyncActivationChange		0x36			resized
+DwmAsyncCancelRotationDelay			0x40000070		w10only
+DwmAsyncChildClipRgnChange	0x40000016	0x32			w7only
+DwmAsyncChildCreate	0x40000010	0x5	0x40000011	0x98	renumbered+resized
+DwmAsyncChildDestroy	0x40000013	0x32	0x40000014		renumbered+resized
+DwmAsyncChildLink	0x40000011	0x42	0x40000012	0x48	renumbered+resized
+DwmAsyncChildStyleChange	0x40000015	0x3	0x40000016		renumbered+resized
+DwmAsyncChildUnlink	0x40000012	0x3	0x40000013		renumbered+resized
+DwmAsyncChildZBandChange			0x40000017		w10only
+DwmAsyncCreateDCompositionHwndTarget			0x40000044	0x40	w10only
+DwmAsyncCreateLogicalSurfaceResources	0x40000043	0x3			w7only
+DwmAsyncCreateSprite	0x40000002	0x7	0x40000002		resized
+DwmAsyncDesktopCreate					w10only
+DwmAsyncDesktopFree			0x40000010		w10only
+DwmAsyncDestroyDCompositionHwndTarget			0x40000045		w10only
+DwmAsyncDestroyLogicalSurfaceResources	0x40000044	0x32			w7only
+DwmAsyncDestroySprite	0x40000003	0x32	0x40000003		resized
+DwmAsyncDirtySprite	0x40000004	0x3	0x40000004	0x40	resized
+DwmAsyncDxBindSwapChain		0x3			resized
+DwmAsyncGhostChange			0x40000032		w10only
+DwmAsyncIconChange			0x40000008	0x44	w10only
+DwmAsyncLogicalSurfaceUpdateClip	0x40000045	0x3			w7only
+DwmAsyncMagnCreate	0x40000047	0x36			renumbered+resized
+DwmAsyncMagnDestroy	0x40000048	0x32	0x40000060		renumbered+resized
+DwmAsyncMagnSetDesktopColorTransform		0x8	0x40000066	0x98	renumbered+resized
+DwmAsyncMagnSetDesktopMagnifierOffsetsDWMUpdated					w10only
+DwmAsyncMagnSetDesktopSamplingMode					w10only
+DwmAsyncMagnSetDesktopTransform		0x3	0x40000067	0x44	renumbered+resized
+DwmAsyncMagnSetFullscreenMagnifierOffsetsDWMUpdated				0x40	w10only
+DwmAsyncMagnSetSamplingMode				0x40	w10only
+DwmAsyncMagnSetSlicerDestinationTextures			0x40000063	0x110	w10only
+DwmAsyncMagnSetWindowColorTransform	0x40000049	0x96	0x40000061		renumbered+resized
+DwmAsyncMagnSetWindowFilterList		0x10	0x40000062	0x110	renumbered+resized
+DwmAsyncMagnSetWindowSharedTextures		0x106	0x40000063	0x110	renumbered+resized
+DwmAsyncMagnSetWindowSlicer			0x40000069	0x54	w10only
+DwmAsyncNotifyAnimationChange		0x36			resized
+DwmAsyncNotifyDigitizerActiveContacts			0x40000055		w10only
+DwmAsyncNotifyDisplayModeChange			0x40000036		w10only
+DwmAsyncNotifyInputActivity			0x40000056		w10only
+DwmAsyncNotifyProtocolChange	0x40000032	0x2			w7only
+DwmAsyncNotifyRotationModeChange			0x40000037		w10only
+DwmAsyncNotifySessionConnected			0x40000031		w10only
+DwmAsyncNotifySpriteDPIChange			0x40000052	0x5	w10only
+DwmAsyncNotifyWallpaperChange					w10only
+DwmAsyncNotifyWindowShadowChange		0x2			resized
+DwmAsyncOwnerChange	0x40000037	0x3	0x40000035		renumbered+resized
+DwmAsyncProcessSurfaceComplete			0x40000006	0xd	w10only
+DwmAsyncRegisterSharedThumbnailVisual				0x81	w10only
+DwmAsyncRegisterSharedThumbnailVisualApiExt					w10only
+DwmAsyncRegisterSharedVirtualDesktopVisual			0x40000050	0x44	w10only
+DwmAsyncRequestEnableChange		0x2			w7only
+DwmAsyncSendTouchContacts					w10only
+DwmAsyncSendWindowArrangingData	0x40000050	0x4	0x40000068	0x50	renumbered+resized
+DwmAsyncSetChildRootVisual					w10only
+DwmAsyncSetCompositionAttribute	0x40000029	0x52	0x80000058	0x58	renumbered+resized
+DwmAsyncSetDesktopColorTransform				0x98	w10only
+DwmAsyncSetHighSchedulerPriority	0x40000038	0x32			w7only
+DwmAsyncSetTransition				0x88	w10only
+DwmAsyncShellWindowChange		0x32			resized
+DwmAsyncShowSprite	0x40000007	0x36	0x40000007		resized
+DwmAsyncSignalGhost			0x40000034	0x50	w10only
+DwmAsyncSnapshotWindow		0x32	0x80000008		renumbered+resized
+DwmAsyncTextChange	0x40000009	0x32	0x40000009		resized
+DwmAsyncTopLevelMouseLeave					w10only
+DwmAsyncUpdateDefaultDesktopThumbnail			0x40000049	0x59	w10only
+DwmAsyncUpdateLargeVisRgn			0x40000082	0x40	w10only
+DwmAsyncUpdateSprite	0x40000006	0x82	0x40000006		resized
+DwmAsyncUpdateVisRgn			0x40000081	0x2	w10only
+DwmAsyncZorderSprite	0x40000005	0x3	0x40000005		resized
+DwmSyncCaptureScreenBits	0x80000006	0x2			w7only
+DwmSyncCaptureSurfaceBits			0x80000006	0xeb	w10only
+DwmSyncDesktopSwitch					w10only
+DwmSyncFlushAndWaitForBatch	0x80000011	0x2			renumbered+resized
+DwmSyncFlushForceRenderAndWaitForBatch			0x80000009		w10only
+DwmSyncFlushLPCQueue		0x2			w7only
+DwmSyncFlushWindowChanges					w10only
+DwmSyncGetCompositionAttribute	0x40000029	0x2	0x80000058	0xeb	renumbered+resized
+DwmSyncGetTitleBarInfo	0x40000018	0x2	0x40000019	0xed	renumbered+resized
+DwmSyncHitTestQuery	0x40000017	0x2	0x40000018	0xed	renumbered+resized
+DwmSyncMagnUpdateWindowSharedTextures		0x2	0x40000064	0xed	renumbered+resized
+DwmSyncNotifyMinimizing			0x40000001		w10only
+DwmSyncRequestTerminateOrphan		0x2			w7only
+DwmSyncSignalGhost			0x40000034	0xed	w10only

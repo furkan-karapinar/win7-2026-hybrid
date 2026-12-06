@@ -1,0 +1,10 @@
+== PSHED.dll (1) ==
+  PshedEnableErrorSource
+== HAL.dll (1) ==
+  HalIsHyperThreadingEnabled
+== KDCOM.dll (1) ==
+  KdD3Transition
+== CLFS.SYS (1) ==
+  ClfsAdvanceLogBase
+== CI.dll (1) ==
+  CiInitialize
